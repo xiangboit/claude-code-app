@@ -51,7 +51,7 @@ fun LoginScreen(
                     value = uiState.serverUrl,
                     onValueChange = viewModel::updateServerUrl,
                     label = { Text("服务器地址") },
-                    placeholder = { Text("http://192.168.1.100:3001") },
+                    placeholder = { Text("http://your-server:3001") },
                     modifier = Modifier.fillMaxWidth(),
                     singleLine = true,
                 )
